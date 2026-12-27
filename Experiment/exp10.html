@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .right {
+            display: flex;
+            gap: 20px;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+
+            .navbar {
+                padding: 15px;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .menu {
+                display: none;
+                flex-direction: column;
+                text-align: center;
+                background: #333;
+                position: absolute;
+                top: 55px;
+                left: 0;
+                width: 100%;
+                padding: 15px 0;
+            }
+
+            .menu.show {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">ShopEase</div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <div class="menu" id="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="right">
+            <span>Cart 🛒</span>
+            <span>Login</span>
+        </div>
+
+    </div>
+
+    <h3 style="margin-left: 15px;">Welcome to ShopEase!</h3>
+    <p style="margin-left: 15px;">Your one-stop destination for all shopping needs.</p>
+
+    <h3 style="margin-left: 1230px ; margin-top: 640px; position: fixed;">Name : Rahul Rai <br> Admission No. : 2026B01010187</h3>
+
+
+</body>
+</html>
