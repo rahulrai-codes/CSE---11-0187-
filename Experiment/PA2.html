@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Time Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #26345c;
+            margin-bottom: 25px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        table {
+            border-collapse: separate;
+            border-spacing: 5px;
+            width: 100%;
+            min-width: 950px;
+        }
+
+        th {
+            background: #26345c;
+            color: white;
+            padding: 15px 10px;
+            border-radius: 7px;
+        }
+
+        td {
+            padding: 13px 8px;
+            text-align: center;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        td:hover {
+            transform: scale(1.04);
+            filter: brightness(0.96);
+        }
+
+        /* Day column */
+        td:first-child {
+            background: #dce4f5;
+            color: #26345c;
+            font-weight: bold;
+        }
+
+        /* Different subject colors */
+        .dt {
+            background: #ffe0b2;
+            color: #874b00;
+        }
+
+        .soft {
+            background: #e1bee7;
+            color: #6a1b78;
+        }
+
+        .web {
+            background: #b3e5fc;
+            color: #075985;
+        }
+
+        .cpp {
+            background: #c8e6c9;
+            color: #1b5e20;
+        }
+
+        .maths {
+            background: #fff9c4;
+            color: #795900;
+        }
+
+        .electronics {
+            background: #ffcdd2;
+            color: #a31525;
+        }
+
+        .mechanical {
+            background: #d7ccc8;
+            color: #5d4037;
+        }
+
+        /* Workshop classes */
+        .workshop {
+            background: #b2dfdb;
+            color: #00574b;
+        }
+
+        .break {
+            background: #e0e0e0;
+            color: #424242;
+        }
+
+        .mentor {
+            background: #d1c4e9;
+            color: #4527a0;
+        }
+
+        .teacher {
+            display: block;
+            font-size: 11px;
+            font-weight: normal;
+            margin-top: 6px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px 8px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>📚 MY WEEKLY TIME TABLE</h1>
+
+    <div class="table-container">
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+            <th>2:00 - 3:00</th>
+            <th>3:00 - 4:00</th>
+            <th>4:00 - 5:00</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td class="dt">DT<span class="teacher">Dr. Neha Singh</span></td>
+            <td class="soft">SOFT SKILLS<span class="teacher">Dr. Mokshi Juyal</span></td>
+            <td colspan="2" class="web">WEB DESIGNING<span class="teacher">Shanu Priya</span></td>
+            <td class="cpp">C++<span class="teacher">Mayank Mittal</span></td>
+            <td class="break">BREAK</td>
+            <td class="electronics">ELECTRONICS<span class="teacher">Dr. Shivani Sharma</span></td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+            <td class="electronics">ELECTRONICS<span class="teacher">Dr. Shivani Sharma</span></td>
+            <td colspan="2" class="workshop">C++ WORKSHOP<span class="teacher">Mayank Mittal</span></td>
+            <td class="dt">DT<span class="teacher">Dr. Neha Singh</span></td>
+            <td class="break">BREAK</td>
+            <td class="soft">SOFT SKILLS<span class="teacher">Dr. Mokshi Juyal</span></td>
+            <td class="mechanical">MECHANICAL<span class="teacher">Manabendra Saha</span></td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td class="mechanical">MECHANICAL<span class="teacher">Manabendra Saha</span></td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+            <td class="cpp">C++<span class="teacher">Mayank Mittal</span></td>
+            <td class="electronics">ELECTRONICS<span class="teacher">Dr. Shivani Sharma</span></td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+            <td class="break">BREAK</td>
+            <td colspan="2" class="mentor">MENTOR MENTEE<span class="teacher">Dr. Shivani Sharma</span></td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td class="dt">DT<span class="teacher">Dr. Neha Singh</span></td>
+            <td class="soft">SOFT SKILLS<span class="teacher">Dr. Mokshi Juyal</span></td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+            <td class="electronics">ELECTRONICS<span class="teacher">Dr. Shivani Sharma</span></td>
+            <td class="mechanical">MECHANICAL<span class="teacher">Manabendra Saha</span></td>
+            <td class="break">BREAK</td>
+            <td colspan="2" class="workshop">MECHANICAL WORKSHOP<span class="teacher">Manabendra Saha</span></td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td class="electronics">ELECTRONICS<span class="teacher">Dr. Shivani Sharma</span></td>
+            <td class="maths">MATHS<span class="teacher">Shivani Chauhan</span></td>
+            <td class="cpp">C++<span class="teacher">Mayank Mittal</span></td>
+            <td class="mechanical">MECHANICAL<span class="teacher">Manabendra Saha</span></td>
+            <td class="soft">SOFT SKILLS<span class="teacher">Dr. Mokshi Juyal</span></td>
+            <td class="break">BREAK</td>
+            <td colspan="2" class="workshop">ELECTRONICS WORKSHOP<span class="teacher">Dr. Sonam Bajwa</span></td>
+        </tr>
+
+    </table>
+    </div>
+<h3 style="margin-left: 120px ; margin-top: 600px;">Name : Rahul Rai <br> Admission No. : 2026B01010187</h3>
+
+</body>
+</html>
