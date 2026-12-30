@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-option{
+    margin: 10px;
+}
+
+.nav-option .options{
+    display: inline-block;
+    position: relative;
+    text-decoration: none;
+    color: #282c3f;
+    margin: 10px;
+    padding-bottom: 8px;
+}
+
+
+.options::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    border-radius: 5px;
+    background-color: #ff3f6c;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+.options:hover::after {
+    width: 100%;
+}
+.search{
+    background-color: #F5F5F6;
+    border-radius: 5px;
+    width: 30%;
+    height: 100%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.search .search-logo{
+    stroke: black;
+    margin: 5px;
+    width: 25px;
+    height: 100%;
+}
+
+.search .search-bar{
+    width: 100%;
+    margin: 10px;
+}
+
+.search-input{
+    width: 100%;
+    color: #696E79;
+    background-color:#F5F5F6;
+    font-size: 1rem;
+    border: none;
+}
+
+.login_info{
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-last-part{
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-login-logo{
+    height: 20px;
+}
+
+.slide-container{
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide{
+    display: flex;
+    width: 300%;
+    animation: slide 12s infinite;
+}
+
+.slide img{
+    width: 33.333%;
+    height: auto;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0%, 25% {
+        transform: translateX(0);
+    }
+
+    33%, 58% {
+        transform: translateX(-33.3333%);
+    }
+
+    66%, 91% {
+        transform: translateX(-66.6666%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.ad-banner{
+    margin-top: 10px;
+}
+
+.ad-banner:hover{
+    cursor: pointer;
+}
+
+.ad-banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.shop-title{
+    text-transform: uppercase;
+    font-size: 1.8em;
+    letter-spacing: 0.3em;
+    margin: 50px 0 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+    color: #3e4152;
+}
+
+.shop-iteams .iteam{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    padding: 8px;
+    overflow: hidden;
+}
+
+.shop-iteams .iteam img{
+    width: 10em;
+    margin: 10px;
+    height: auto; 
+}
+
+.shop-iteams .iteam img:hover{
+    cursor: pointer;
+}
